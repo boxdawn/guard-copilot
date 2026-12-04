@@ -2,4 +2,4 @@
 
 Built files only. Source, install steps and limits: https://github.com/boxdawn/guard
 
-This build: v0.4.27, from boxdawn/guard e6a62b294bf518e681947cbccd2b53061c180869.
+This build: v0.4.28, from boxdawn/guard 519f97f7a58327b14e08ceeb909f666e83dac083.
