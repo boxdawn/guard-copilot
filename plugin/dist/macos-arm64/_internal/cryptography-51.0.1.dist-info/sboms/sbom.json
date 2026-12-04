@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
   "version": 1,
-  "serialNumber": "urn:uuid:0f466a79-50e6-45fd-854d-7a0e243c6d64",
+  "serialNumber": "urn:uuid:25cceb1d-8674-40e0-a6b7-ee2c806aae7a",
   "metadata": {
-    "timestamp": "2026-12-01T18:19:22Z"
+    "timestamp": "2026-12-04T00:25:12Z"
   },
   "components": [
     {
@@ -27,11 +27,11 @@
       "properties": [
         {
           "name": "build:operating-system",
-          "value": "linux"
+          "value": "macos"
         },
         {
           "name": "build:architecture",
-          "value": "aarch64"
+          "value": "arm64"
         },
         {
           "name": "build:flags",
