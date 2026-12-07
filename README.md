@@ -2,4 +2,4 @@
 
 Built files only: plugin/ for Copilot CLI, codex/ for Codex CLI. Source, install steps and limits: https://github.com/boxdawn/guard
 
-This build: v0.4.31, from boxdawn/guard 2a933fb614b8ca0e65bbcf1a89e503d7803d0291.
+This build: v0.4.32, from boxdawn/guard b274c8f7fe5b1989623e870295b229116449c5f1.
