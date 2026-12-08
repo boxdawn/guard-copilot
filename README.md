@@ -2,4 +2,4 @@
 
 Built files only: plugin/ for Copilot CLI, codex/ for Codex CLI, antigravity/ for Antigravity CLI. Source, install steps and limits: https://github.com/boxdawn/guard
 
-This build: v0.4.35, from boxdawn/guard 429a8d769c3187e686f3c14fe5f50be7eaf1c82f.
+This build: v0.4.36, from boxdawn/guard c43d7c34a7fd938c0b1a02cf7ac15d5ac39dace7.
