@@ -2,4 +2,4 @@
 
 Built files only: plugin/ for Copilot CLI, codex/ for Codex CLI, antigravity/ for Antigravity CLI, droid/ for Factory Droid. Source, install steps and limits: https://github.com/boxdawn/guard
 
-This build: v0.4.53, from boxdawn/guard e16cd53147d43efa04326905dd69614df98ff0f6.
+This build: v0.4.54, from boxdawn/guard c886a560c67bf0fe410f35cabb4bcd9c322f4d60.
